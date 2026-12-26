@@ -1,0 +1,11 @@
+{
+  "release": {
+    "app": "altgirl-linux-x86_64",
+    "version": "0.2.0",
+    "build": 2,
+    "size": 4755329,
+    "sha256": "26d386102ac7ca2db84ac20d002f90e23d24249702b0d5388f455eef75ca918c",
+    "parts": 7
+  },
+  "signature": "/GI7yysqTONIpNdl8laNQNvpXRCPZwOgCKqU2wYsaTXuQsQAxnDuWA6eMniWSV3XAjLk1rzyXYnTHGdgjTO/Aw=="
+}
